@@ -23,6 +23,6 @@ This project is currently under development. I am creating a simplified version 
 ### ➥&nbsp; Roadmap
 
 **Step 0: Configuring**  ●  
-Step 1: Buisness Logic  
+Step 1: Business Logic  
 Step 2: Telegram API  
-Step 3: Bridge 4 Buisness & API
+Step 3: Bridge 4 Business & API
